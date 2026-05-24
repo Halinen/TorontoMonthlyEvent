@@ -519,7 +519,7 @@ function Calendar({ lang }){
     <section>
       <SectionHead n={t.sec02_n} en={t.sec02_en} cn="日历视图 · 五月每一天" sub={t.sec02_sub} lang={lang}/>
       <div ref={gridRef} style={{
-        display:"grid", gridTemplateColumns:"repeat(7, 1fr)",
+        display:"grid", gridTemplateColumns:"repeat(7, minmax(0, 1fr))",
         border:"1px solid var(--ink)", borderRight:0, borderBottom:0,
         margin:"24px 0 60px",
       }}>
